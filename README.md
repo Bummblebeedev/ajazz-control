@@ -41,9 +41,9 @@ Profiles stay in `%APPDATA%\AJAZZ` on your PC. There are no accounts, no telemet
 
 <img src="docs/assets/ajazz-keys.png" alt="Remap any key" width="100%">
 
-<img src="docs/assets/ajazz-lighting.png" alt="See the effect first" width="100%">
+<img src="docs/assets/ajazz-effects.jpg" alt="See the effect first" width="100%">
 
-<img src="docs/assets/ajazz-live.png" alt="Live lighting" width="100%">
+<img src="docs/assets/ajazz-live.jpg" alt="Live lighting" width="100%">
 
 <img src="docs/assets/ajazz-perf.png" alt="Response and sleep" width="100%">
 
