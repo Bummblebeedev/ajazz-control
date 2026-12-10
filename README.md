@@ -2,58 +2,51 @@
 
 # AJAZZ Control
 
-**Unofficial Windows software for the AJAZZ AK820 Max Plus.** Remap keys, paint per-key RGB, run live effects and record macros. One small exe with no installer.
+Unofficial Windows software to remap keys, set the lighting and record macros. For the AJAZZ AK820 Max Plus.
 
-**[Download AJAZZ.exe](https://github.com/Bummblebeedev/ajazz-control/releases/latest/download/AJAZZ.exe)** · [Website](https://bummblebeedev.github.io/ajazz-control/) · [All releases](https://github.com/Bummblebeedev/ajazz-control/releases)
+**[Download AJAZZ.exe](https://github.com/Bummblebeedev/ajazz-control/releases/latest/download/AJAZZ.exe)** or read the [website](https://bummblebeedev.github.io/ajazz-control/).
 
-> Status: **Beta**. Connecting and reading status have been tested on a real AK820 Max Plus.
+## What it does
 
-## Features
+- **Remap any key.** Click or drag across keys, then give them a key, a media control, a shortcut, a combination or a macro.
+- **See the effect first.** Every effect plays on the on-screen board while you set brightness, speed, direction and colour.
+- **Live lighting.** Reactive ripple, aurora and a typing heatmap, drawn by the app while it runs.
+- **Response and sleep.** Choose a response gear, the sleep timer and whether the top row sends F-keys or media keys.
 
-- **Remap any key**: Base and Fn layers. Assign keys, media controls, app shortcuts, key combinations or macros. Drag to select several keys at once.
-- **Per-key RGB, drag to paint**: Pick a colour and drag across the keyboard. Alt erases. A spectrum fill, presets and recently used colours are one click away.
-- **16 effects, previewed**: Every built-in effect plays on an on-screen keyboard as you tune brightness, speed, direction and colour.
-- **Live effects**: Reactive ripple, aurora and a typing heatmap, rendered by the app in real time from your key presses.
-- **Macro recorder**: Record key sequences with their timing, adjust the delays, then put them on any key.
-- **Profiles**: Keep separate setups for work and games. Switch from the title bar and import or export them as files.
-- **Game mode**: Block the Windows key, Alt+Tab and Alt+F4 while you play. It keeps working from the system tray.
-- **Performance**: Key response time, sleep timer, and whether the top row sends F-keys or media keys.
-- **Battery at a glance**: Battery level and connection mode (wired or 2.4 GHz) sit in the title bar.
+## Before the first launch
 
-## Install
-
-1. Install the [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) (x64) if you don't have it. WebView2 is already part of Windows 11.
-2. Download **AJAZZ.exe** from the [latest release](https://github.com/Bummblebeedev/ajazz-control/releases/latest). There's no installer.
-3. Quit the stock AJAZZ driver, connect the keyboard with the USB cable or the 2.4 GHz receiver, and run the app.
-
-Windows SmartScreen may warn because the exe isn't code-signed: click **More info**, then **Run anyway**.
-
-SHA-256 of v1.1.0:
+- **.NET 8 Desktop Runtime.** Install the x64 runtime from [Microsoft](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) if it is missing. WebView2 already ships with Windows 11.
+- **Quit the AJAZZ driver.** Close the stock driver from its tray icon, so only one program talks to the keyboard.
+- **SmartScreen.** The exe is not code-signed. Choose More info, then Run anyway. Check the file against this SHA-256:
 
 ```
 a3b31f852472af63e49c555b8fedb0fe0a7432323c129be87ff7dbd77f62d0a2  AJAZZ.exe
 ```
 
-## Screenshots
+## Questions
 
-**Lighting**
+**Is this made by AJAZZ?**
+No. It is an independent project, not affiliated with or endorsed by AJAZZ. The protocol was worked out from the stock driver so the keyboard can be used with other software.
 
-<img src="docs/assets/ajazz-lighting.png" alt="Lighting" width="100%">
+**Which keyboards work?**
+The AJAZZ AK820 Max Plus, over the USB cable or the 2.4 GHz receiver. Other AJAZZ models speak different protocols.
 
-**Per-key colour**
+**Is it safe for the keyboard?**
+Connecting and reading the battery and mode have been tested on a real AK820 Max Plus. Use it at your own risk; Settings, Restore factory settings resets the keyboard.
 
-<img src="docs/assets/ajazz-paint.png" alt="Per-key colour" width="100%">
+**Where are my settings?**
+Profiles stay in `%APPDATA%\AJAZZ` on your PC. There are no accounts, no telemetry and nothing online.
 
-**Key remap**
+## Screens
 
-<img src="docs/assets/ajazz-keys.png" alt="Key remap" width="100%">
+<img src="docs/assets/ajazz-keys.png" alt="Remap any key" width="100%">
 
-## Problems
+<img src="docs/assets/ajazz-lighting.png" alt="See the effect first" width="100%">
 
-Open an [issue](https://github.com/Bummblebeedev/ajazz-control/issues) with your keyboard model and what happened.
+<img src="docs/assets/ajazz-live.png" alt="Live lighting" width="100%">
 
-## Disclaimer
+<img src="docs/assets/ajazz-perf.png" alt="Response and sleep" width="100%">
 
-This is an independent project. It is not affiliated with, endorsed by or supported by AJAZZ. AJAZZ and product names belong to their respective owners. The software is provided as is, without warranty. Use it at your own risk.
+---
 
-This repository contains release builds only.
+Unofficial software. Not affiliated with, endorsed by or supported by AJAZZ. AJAZZ and product names belong to their respective owners. Provided as is, without warranty. This repository holds release builds only.
